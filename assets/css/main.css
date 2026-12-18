@@ -7,9 +7,7 @@
   --accent: #16618c;
   --accent-hover: #9a3548;
   --feature: #f1f8f5;
-  --accepted-bg: #16618c;
-  --accepted-border: #16618c;
-  --accepted-text: #ffffff;
+  --accepted: #9a3548;
   --review: #28715a;
   --preparation: #88652a;
   --max: 980px;
@@ -23,9 +21,7 @@
   --accent: #8ec9eb;
   --accent-hover: #f1a9b3;
   --feature: #202e28;
-  --accepted-bg: #245f82;
-  --accepted-border: #3b7ea5;
-  --accepted-text: #f3f9fd;
+  --accepted: #f1a9b3;
   --review: #8cd2b6;
   --preparation: #e5c389;
 }
@@ -84,9 +80,10 @@ h3 { font-size: 16px; line-height: 1.5; font-weight: 650; margin-bottom: 6px; ov
 .publication p { margin-bottom: 8px; }
 .authors { font-size: 13px; color: var(--muted); line-height: 1.7; }
 .authors strong { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
-.publication-status { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 12px; color: var(--muted); }
-.status-accepted { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 3px; font-weight: 700; letter-spacing: 0.01em; background: var(--accepted-bg); color: var(--accepted-text); border: 1px solid var(--accepted-border); }
+.publication-status { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 13px; font-size: 12px; color: var(--muted); }
+.status-accepted { color: var(--accepted); font-weight: 700; }
 .status-review { color: var(--review); font-weight: 700; }
+.status-preprint { color: var(--muted); font-weight: 600; }
 .status-preparation { color: var(--preparation); font-weight: 700; }
 .paper-summary { font-size: 14px; }
 .contribution { font-size: 13px; color: var(--muted); }
